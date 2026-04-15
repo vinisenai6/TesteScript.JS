@@ -53,16 +53,44 @@
 ///////////////////////6///////////////////
 
 
-// const valores = [100, 250, 80, 320, 50, 600]
-// for(let i = 0;i > 100;i++){
-//     function mostrarMaior(valores){
-//     if(valores[i] > 100){
-//         console.log("Os maiores que 100 são : " + valores)
+// let pedidos = [100, 250, 80, 320, 50, 600];
+
+// for (let i = 0; i < pedidos.length; i++) {
+//     if (pedidos[i] > 100) {
+//         console.log(pedidos[i]);
 //     }
 // }
+
+
+
+////7////
+// function totalVendas() {
+//     let vendas = [200, 150, 300, 50];
+//     let total = 0;
+
+//     for (let i = 0; i < vendas.length; i++) {
+//         total += vendas[i];
+//     }
+
+//     return total;
 // }
 
-// mostrarMaior(valores)
+
+/////////////////8///////////////////
+// let alunos = [
+//     { nome: "Ana", nota: 8 },
+//     { nome: "Bruno", nota: 5 },
+//     { nome: "Carlos", nota: 7 },
+//     { nome: "Daniel", nota: 4 }
+// ];
+
+// for (let i = 0; i < alunos.length; i++) {
+//     if (alunos[i].nota >= 7) {
+//         console.log(alunos[i].nome);
+//     }
+// }
+
+// console.log(totalVendas());
 
 
 
